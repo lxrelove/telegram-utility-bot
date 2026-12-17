@@ -1,2 +1,3 @@
 python-telegram-bot>=21
+segno>=1.6
 pytest>=8
